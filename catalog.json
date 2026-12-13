@@ -1,0 +1,25 @@
+[
+  {
+    "id": "radhakrishn",
+    "title": "ရာဒါခရစ်ရှနား",
+    "originalTitle": "RadhaKrishn",
+    "category": "ဇာတ်လမ်းတွဲ",
+    "status": "ပြသနေဆဲ",
+    "year": 2018,
+    "genres": [
+      "Drama"
+    ],
+    "posterUrl": "",
+    "episodes": [
+      {
+        "id": "radhakrishn-ep-1",
+        "number": 1,
+        "title": "အပိုင်း ၁",
+        "duration": "",
+        "videoUrl": "",
+        "subtitleUrl": "",
+        "subtitleCues": []
+      }
+    ]
+  }
+]
