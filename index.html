@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="my" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CineBox MM">
+  <title>CineBox MM — ရုပ်ရှင်နှင့် ဇာတ်လမ်းတွဲ Portal</title>
+  <!-- Google Fonts: Noto Sans Myanmar & Inter with system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Myanmar"', 'Inter', 'Myanmar Text', 'Padauk', 'system-ui', 'sans-serif'],
+            display: ['Inter', '"Noto Sans Myanmar"', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            cinema: {
+              bg: '#0b0d12',
+              surface: '#141824',
+              elevated: '#1b2132',
+              border: '#262f45',
+              accent: '#f59e0b'
+            }
+          }
+        }
+      }
+    };
+  </script>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Noto Sans Myanmar", Inter, Myanmar Text, Padauk, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-4{left:1rem;right:1rem}.bottom-0{bottom:0px}.left-0{left:0px}.left-3\.5{left:0.875rem}.right-0{right:0px}.right-2{right:0.5rem}.top-0{top:0px}.top-1\/2{top:50%}.bottom-12{bottom:3rem}.right-4{right:1rem}.top-20{top:5rem}.bottom-2\.5{bottom:0.625rem}.left-2\.5{left:0.625rem}.top-2\.5{top:0.625rem}.z-40{z-index:40}.z-50{z-index:50}.z-20{z-index:20}.z-\[60\]{z-index:60}.z-\[70\]{z-index:70}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.mt-0\.5{margin-top:0.125rem}.mb-1{margin-bottom:0.25rem}.ml-1{margin-left:0.25rem}.mt-1{margin-top:0.25rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.line-clamp-3{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-video{aspect-ratio:16 / 9}.aspect-\[2\/3\]{aspect-ratio:2/3}.h-10{height:2.5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-full{height:100%}.max-h-\[92vh\]{max-height:92vh}.max-h-\[96vh\]{max-height:96vh}.max-h-48{max-height:12rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-full{width:100%}.w-44{width:11rem}.min-w-0{min-width:0px}.min-w-\[44px\]{min-width:44px}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-\[92\%\]{max-width:92%}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-0\.5{gap:0.125rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-0{border-width:0px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-l{border-left-width:1px}.border-dashed{border-style:dashed}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-rose-500\/30{border-color:rgb(244 63 94 / 0.3)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-amber-400\/50{border-color:rgb(251 191 36 / 0.5)}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.bg-\[\#0b0d12\]{--tw-bg-opacity:1;background-color:rgb(11 13 18 / var(--tw-bg-opacity, 1))}.bg-\[\#0b0d12\]\/90{background-color:rgb(11 13 18 / 0.9)}.bg-\[\#0b0d12\]\/95{background-color:rgb(11 13 18 / 0.95)}.bg-\[\#141824\]{--tw-bg-opacity:1;background-color:rgb(20 24 36 / var(--tw-bg-opacity, 1))}.bg-\[\#141824\]\/70{background-color:rgb(20 24 36 / 0.7)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-\[\#0b0d12\]\/70{background-color:rgb(11 13 18 / 0.7)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-black\/95{background-color:rgb(0 0 0 / 0.95)}.bg-rose-950\/30{background-color:rgb(76 5 25 / 0.3)}.bg-\[\#10141f\]{--tw-bg-opacity:1;background-color:rgb(16 20 31 / var(--tw-bg-opacity, 1))}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-amber-500\/95{background-color:rgb(245 158 11 / 0.95)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#141824\]{--tw-gradient-from:#141824 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 24 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#0b0d12\]{--tw-gradient-from:#0b0d12 var(--tw-gradient-from-position);--tw-gradient-to:rgb(11 13 18 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-amber-500{--tw-gradient-to:rgb(245 158 11 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f59e0b var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#141824\]{--tw-gradient-to:rgb(20 24 36 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #141824 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-orange-600{--tw-gradient-to:#ea580c var(--tw-gradient-to-position)}.to-black{--tw-gradient-to:#000 var(--tw-gradient-to-position)}.to-\[\#1d2336\]{--tw-gradient-to:#1d2336 var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-3\.5{padding:0.875rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-5{padding:1.25rem}.p-0\.5{padding:0.125rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pb-0\.5{padding-bottom:0.125rem}.pb-24{padding-bottom:6rem}.pl-10{padding-left:2.5rem}.pr-8{padding-right:2rem}.pt-3{padding-top:0.75rem}.pt-5{padding-top:1.25rem}.pt-4{padding-top:1rem}.pt-1{padding-top:0.25rem}.text-left{text-align:left}.text-center{text-align:center}.font-display{font-family:Inter, "Noto Sans Myanmar", system-ui, sans-serif}.font-sans{font-family:"Noto Sans Myanmar", Inter, Myanmar Text, Padauk, system-ui, sans-serif}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-tight{line-height:1.25}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.text-\[\#0b0d12\]{--tw-text-opacity:1;color:rgb(11 13 18 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-amber-100\/80{color:rgb(254 243 199 / 0.8)}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184 / var(--tw-placeholder-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-amber-950\/40{--tw-shadow-color:rgb(69 26 3 / 0.4);--tw-shadow:var(--tw-shadow-colored)}.shadow-amber-950\/50{--tw-shadow-color:rgb(69 26 3 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-white\/10{--tw-ring-color:rgb(255 255 255 / 0.1)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-amber-500\/30 *::selection{background-color:rgb(245 158 11 / 0.3)}.selection\:text-amber-200 *::selection{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.selection\:bg-amber-500\/30::selection{background-color:rgb(245 158 11 / 0.3)}.selection\:text-amber-200::selection{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-amber-400:hover{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.hover\:border-amber-500\/40:hover{border-color:rgb(245 158 11 / 0.4)}.hover\:border-amber-500\/50:hover{border-color:rgb(245 158 11 / 0.5)}.hover\:border-white\/25:hover{border-color:rgb(255 255 255 / 0.25)}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-500\/15:hover{background-color:rgb(245 158 11 / 0.15)}.hover\:bg-amber-500\/20:hover{background-color:rgb(245 158 11 / 0.2)}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-white\/5:hover{background-color:rgb(255 255 255 / 0.05)}.hover\:bg-rose-900\/40:hover{background-color:rgb(136 19 55 / 0.4)}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-emerald-500\/25:hover{background-color:rgb(16 185 129 / 0.25)}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-amber-500:focus{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500\/25:focus{--tw-ring-color:rgb(245 158 11 / 0.25)}.focus\:ring-amber-500\/50:focus{--tw-ring-color:rgb(245 158 11 / 0.5)}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:bottom-14{bottom:3.5rem}.sm\:col-span-1{grid-column:span 1 / span 1}.sm\:inline-flex{display:inline-flex}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:gap-5{gap:1.25rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width: 768px){.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-8{grid-column:span 8 / span 8}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:pb-12{padding-bottom:3rem}}@media (min-width: 1024px){.lg\:w-48{width:12rem}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}}</style><link rel="manifest" href="blob:null/9c4ab595-d787-41c3-89e2-31346eeafc9a"></head>
+<body class="min-h-screen bg-[#0b0d12] text-slate-100 font-sans antialiased pb-24 md:pb-12 overflow-x-hidden selection:bg-amber-500/30 selection:text-amber-200">
+
+  <!-- Desktop & Tablet Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0b0d12]/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <!-- Brand Identity -->
+      <button id="brandBtn" type="button" class="flex items-center gap-2.5 text-left shrink-0 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500/50">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-600 text-[#0b0d12] shadow-lg shadow-amber-950/50">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5v-13Zm6.2 3.1a.8.8 0 0 0-1.2.69v5.42a.8.8 0 0 0 1.2.69l4.7-2.71a.8.8 0 0 0 0-1.38l-4.7-2.71Z"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="font-display text-lg font-extrabold tracking-tight text-white leading-tight">
+            CineBox <span class="text-amber-400">MM</span>
+          </div>
+          <p class="text-[11px] text-slate-400 leading-tight">ရုပ်ရှင်နှင့် ဇာတ်လမ်းတွဲ စုစည်းမှု</p>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-1" aria-label="ပင်မလမ်းညွှန်">
+        <button type="button" data-desk-nav="home" class="rounded-xl px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/5 hover:text-white">
+          ပင်မ
+        </button>
+        <button type="button" data-desk-nav="search" class="rounded-xl px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/5 hover:text-white">
+          ရှာဖွေရန်
+        </button>
+        <button type="button" data-desk-nav="add" class="rounded-xl px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/5 hover:text-white">
+          အသစ်တင်ရန်
+        </button>
+        <button type="button" data-desk-nav="storage" class="rounded-xl px-3.5 py-2 text-xs font-semibold text-amber-400 bg-amber-500/10 transition hover:bg-amber-500/15">
+          သိမ်းဆည်းမှု
+        </button>
+      </nav>
+
+      <!-- Live Search Bar -->
+      <div class="flex-1 max-w-md">
+        <div class="relative">
+          <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="ခေါင်းစဉ်၊ Genre သို့မဟုတ် ခုနှစ် ရှာပါ..." class="w-full rounded-xl border border-white/10 bg-[#141824] py-2 pl-10 pr-8 text-xs sm:text-sm text-white placeholder-slate-400 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/25">
+          <button id="clearSearchBtn" type="button" title="ရှင်းလင်းမည်" class="hidden absolute right-2 top-1/2 -translate-y-1/2 rounded-lg p-1 text-slate-400 hover:bg-white/10 hover:text-white">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Upload Button (Desktop) -->
+      <button id="topAddBtn" type="button" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-amber-500 px-3.5 py-2 text-xs font-bold text-[#0b0d12] shadow-lg shadow-amber-950/40 transition hover:bg-amber-400 active:scale-[0.98] shrink-0">
+        <span>+ အသစ်တင်ရန်</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="mx-auto max-w-7xl space-y-6 px-4 pt-5 sm:px-6">
+
+    <!-- Featured Cinema Banner -->
+    <section id="heroBanner" class="overflow-hidden rounded-3xl border border-white/10 bg-[#141824] shadow-2xl">
+          <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-6 p-5 sm:p-8 bg-gradient-to-r from-[#0b0d12] via-[#141824] to-[#1d2336]">
+            <div class="md:col-span-8 space-y-3.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="rounded-full bg-amber-500 px-3 py-0.5 font-bold text-[#0b0d12]">အထူးပြသချက်</span>
+                <span class="rounded-full border border-amber-400/50 bg-amber-500/15 px-2.5 py-0.5 font-semibold text-amber-300">နမူနာ</span>
+                <span class="rounded-full bg-white/10 px-2.5 py-0.5 text-slate-200">ဇာတ်လမ်းတွဲ</span>
+                <span class="rounded-full bg-white/5 px-2.5 py-0.5 text-slate-300">ပြသနေဆဲ</span>
+                <span class="text-slate-400">2026 • 2 ပိုင်း</span>
+              </div>
+              <div>
+                <h1 class="text-xl sm:text-3xl font-extrabold text-white leading-snug">မန္တလေးညနေခင်း လျှို့ဝှက်ချက်</h1>
+                <p class="font-display text-xs sm:text-sm text-slate-400">Dusk Over Mandalay</p>
+              </div>
+              <p class="max-w-2xl text-xs sm:text-sm text-slate-300 line-clamp-3">ဧရာဝတီမြစ်ကမ်းဘေးရှိ ရှေးဟောင်းစာကြည့်တိုက်တစ်ခုမှ ပျောက်ဆုံးသွားသော ဓာတ်ပုံဖလင်လိပ်များကို စုံထောက်တစ်ဦးက လိုက်လံဖော်ထုတ်သည့် နမူနာဇာတ်လမ်းတွဲ။</p>
+              <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                <button id="heroPlayBtn" type="button" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-5 py-2.5 text-xs sm:text-sm font-bold text-[#0b0d12] shadow-lg shadow-amber-950/40 hover:bg-amber-400">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                  <span>ကြည့်ရှုမည်</span>
+                </button>
+                <button id="heroManageBtn" type="button" class="rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-xs sm:text-sm font-medium text-white hover:bg-white/10">
+                  အပိုင်းများ စီမံမည်
+                </button>
+              </div>
+            </div>
+            <div class="hidden md:block md:col-span-4">
+              <div class="mx-auto aspect-[2/3] w-44 lg:w-48 overflow-hidden rounded-2xl border border-white/15 shadow-2xl">
+                
+          <svg viewBox="0 0 300 450" class="h-full w-full object-cover" role="img" aria-label="မန္တလေးညနေခင်း လျှို့ဝှက်ချက်">
+            <defs>
+              <linearGradient id="p_samplemdychronicle_hero" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2c1810"></stop>
+                <stop offset="58%" stop-color="#b45309"></stop>
+                <stop offset="100%" stop-color="#0b0d12"></stop>
+              </linearGradient>
+              <radialGradient id="p_samplemdychronicle_hero_r" cx="80%" cy="20%" r="55%">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"></stop>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="450" fill="url(#p_samplemdychronicle_hero)"></rect>
+            <rect width="300" height="450" fill="url(#p_samplemdychronicle_hero_r)"></rect>
+            <circle cx="236" cy="92" r="54" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2"></circle>
+            <polygon points="226,76 254,92 226,108" fill="#f59e0b" fill-opacity="0.45"></polygon>
+            <path d="M0 326 Q150 278 300 336 L300 450 L0 450 Z" fill="#0b0d12" fill-opacity="0.78"></path>
+            <text x="20" y="365" fill="#f59e0b" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">DUSK OVER MANDALAY</text>
+            <foreignObject x="20" y="375" width="260" height="62">
+              <div xmlns="http://www.w3.org/1999/xhtml" style="color:#ffffff;font-family:'Noto Sans Myanmar',Inter,sans-serif;font-size:15px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+                မန္တလေးညနေခင်း လျှို့ဝှက်ချက်
+              </div>
+            </foreignObject>
+          </svg>
+        
+              </div>
+            </div>
+          </div>
+        </section>
+
+    <!-- Category, Status & Genre Filters -->
+    <section class="space-y-3 rounded-2xl border border-white/10 bg-[#141824] p-3.5 sm:p-4">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <!-- Category Tabs -->
+        <div id="categoryTabs" class="flex items-center gap-1.5 overflow-x-auto pb-0.5" role="tablist" aria-label="အမျိုးအစား"><button type="button" data-cat="အားလုံး" class="shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold transition bg-amber-500 text-[#0b0d12]">အားလုံး</button><button type="button" data-cat="ဇာတ်လမ်းတွဲ" class="shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold transition bg-[#0b0d12] text-slate-300 hover:bg-white/10 hover:text-white">ဇာတ်လမ်းတွဲ</button><button type="button" data-cat="ရုပ်ရှင်" class="shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold transition bg-[#0b0d12] text-slate-300 hover:bg-white/10 hover:text-white">ရုပ်ရှင်</button><button type="button" data-cat="အန်နီမေးရှင်း" class="shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold transition bg-[#0b0d12] text-slate-300 hover:bg-white/10 hover:text-white">အန်နီမေးရှင်း</button></div>
+
+        <!-- Status Filter -->
+        <div class="flex items-center gap-2 overflow-x-auto">
+          <span class="text-xs text-slate-400 shrink-0">အခြေအနေ:</span>
+          <div id="statusFilterGroup" class="flex items-center gap-1 rounded-xl border border-white/10 bg-[#0b0d12] p-1 shrink-0"><button type="button" data-status="အားလုံး" class="shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium transition bg-amber-500/20 text-amber-300 font-semibold">အားလုံး</button><button type="button" data-status="ပြသနေဆဲ" class="shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium transition text-slate-400 hover:text-white">ပြသနေဆဲ</button><button type="button" data-status="ပြီးဆုံး" class="shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium transition text-slate-400 hover:text-white">ပြီးဆုံး</button><button type="button" data-status="မကြာမီ" class="shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium transition text-slate-400 hover:text-white">မကြာမီ</button></div>
+        </div>
+      </div>
+
+      <!-- Clickable Genre Filter Pills -->
+      <div class="flex items-center gap-2 border-t border-white/10 pt-3 overflow-x-auto">
+        <span class="text-xs text-slate-400 shrink-0">Genre:</span>
+        <div id="genrePills" class="flex items-center gap-1.5"><button type="button" data-genre="အားလုံး" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-amber-500 bg-amber-500/20 text-amber-200 font-semibold">အားလုံး</button><button type="button" data-genre="Mystery" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25">Mystery</button><button type="button" data-genre="Drama" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25">Drama</button><button type="button" data-genre="Thriller" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25">Thriller</button><button type="button" data-genre="Action" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25">Action</button><button type="button" data-genre="Adventure" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25">Adventure</button><button type="button" data-genre="Fantasy" class="shrink-0 rounded-full border px-3 py-1 text-xs transition border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25">Fantasy</button></div>
+      </div>
+    </section>
+
+    <!-- Catalog Header & Poster Grid -->
+    <section class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <h2 class="text-base sm:text-lg font-bold text-white">ရုပ်ရှင်နှင့် ဇာတ်လမ်းတွဲ စာရင်း</h2>
+          <span id="catalogCountBadge" class="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">3 ခု</span>
+        </div>
+        <button id="resetFiltersBtn" type="button" class="hidden rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-xs font-medium text-amber-300 hover:bg-amber-500/20">
+          Filter အားလုံးရှင်းမည်
+        </button>
+      </div>
+
+      <div id="catalogGrid" class="grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 sm:gap-5">
+            <article data-id="sample-mdy-chronicle" class="group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-[#141824] transition hover:-translate-y-1 hover:border-amber-500/50 hover:shadow-xl flex flex-col">
+              <div class="relative aspect-[2/3] w-full overflow-hidden bg-[#0b0d12]">
+                
+          <svg viewBox="0 0 300 450" class="h-full w-full object-cover" role="img" aria-label="မန္တလေးညနေခင်း လျှို့ဝှက်ချက်">
+            <defs>
+              <linearGradient id="p_samplemdychronicle_grid" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2c1810"></stop>
+                <stop offset="58%" stop-color="#b45309"></stop>
+                <stop offset="100%" stop-color="#0b0d12"></stop>
+              </linearGradient>
+              <radialGradient id="p_samplemdychronicle_grid_r" cx="80%" cy="20%" r="55%">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"></stop>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="450" fill="url(#p_samplemdychronicle_grid)"></rect>
+            <rect width="300" height="450" fill="url(#p_samplemdychronicle_grid_r)"></rect>
+            <circle cx="236" cy="92" r="54" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2"></circle>
+            <polygon points="226,76 254,92 226,108" fill="#f59e0b" fill-opacity="0.45"></polygon>
+            <path d="M0 326 Q150 278 300 336 L300 450 L0 450 Z" fill="#0b0d12" fill-opacity="0.78"></path>
+            <text x="20" y="365" fill="#f59e0b" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">DUSK OVER MANDALAY</text>
+            <foreignObject x="20" y="375" width="260" height="62">
+              <div xmlns="http://www.w3.org/1999/xhtml" style="color:#ffffff;font-family:'Noto Sans Myanmar',Inter,sans-serif;font-size:15px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+                မန္တလေးညနေခင်း လျှို့ဝှက်ချက်
+              </div>
+            </foreignObject>
+          </svg>
+        
+                <div class="absolute left-2.5 top-2.5 flex flex-wrap gap-1">
+                  <span class="rounded-lg bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-white">ဇာတ်လမ်းတွဲ</span>
+                  <span class="rounded-lg bg-amber-500 px-1.5 py-0.5 text-[10px] font-bold text-[#0b0d12]">နမူနာ</span>
+                </div>
+                
+                  <div class="absolute bottom-2.5 left-2.5 rounded-md bg-amber-500/95 px-2 py-0.5 font-display text-[10px] font-bold text-[#0b0d12]">
+                    SRT / ASS
+                  </div>
+                
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-3 space-y-2">
+                <h3 class="text-xs sm:text-sm font-bold text-white line-clamp-2 group-hover:text-amber-400 transition">မန္တလေးညနေခင်း လျှို့ဝှက်ချက်</h3>
+                <div class="flex items-center justify-between gap-1 text-[11px] text-slate-400">
+                  <span>2026 • 2 ပိုင်း</span>
+                  <span class="rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-slate-200">ပြသနေဆဲ</span>
+                </div>
+              </div>
+            </article>
+          
+            <article data-id="sample-gokteik-movie" class="group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-[#141824] transition hover:-translate-y-1 hover:border-amber-500/50 hover:shadow-xl flex flex-col">
+              <div class="relative aspect-[2/3] w-full overflow-hidden bg-[#0b0d12]">
+                
+          <svg viewBox="0 0 300 450" class="h-full w-full object-cover" role="img" aria-label="ဂုတ်ထိပ်မီးရထား နောက်ဆုံးခရီး">
+            <defs>
+              <linearGradient id="p_samplegokteikmovie_grid" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#111827"></stop>
+                <stop offset="58%" stop-color="#1e3a8a"></stop>
+                <stop offset="100%" stop-color="#0b0d12"></stop>
+              </linearGradient>
+              <radialGradient id="p_samplegokteikmovie_grid_r" cx="80%" cy="20%" r="55%">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"></stop>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="450" fill="url(#p_samplegokteikmovie_grid)"></rect>
+            <rect width="300" height="450" fill="url(#p_samplegokteikmovie_grid_r)"></rect>
+            <circle cx="236" cy="92" r="54" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2"></circle>
+            <polygon points="226,76 254,92 226,108" fill="#f59e0b" fill-opacity="0.45"></polygon>
+            <path d="M0 326 Q150 278 300 336 L300 450 L0 450 Z" fill="#0b0d12" fill-opacity="0.78"></path>
+            <text x="20" y="365" fill="#f59e0b" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">LAST TRAIN ACROSS GOKTEI</text>
+            <foreignObject x="20" y="375" width="260" height="62">
+              <div xmlns="http://www.w3.org/1999/xhtml" style="color:#ffffff;font-family:'Noto Sans Myanmar',Inter,sans-serif;font-size:15px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+                ဂုတ်ထိပ်မီးရထား နောက်ဆုံးခရီး
+              </div>
+            </foreignObject>
+          </svg>
+        
+                <div class="absolute left-2.5 top-2.5 flex flex-wrap gap-1">
+                  <span class="rounded-lg bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-white">ရုပ်ရှင်</span>
+                  <span class="rounded-lg bg-amber-500 px-1.5 py-0.5 text-[10px] font-bold text-[#0b0d12]">နမူနာ</span>
+                </div>
+                
+                  <div class="absolute bottom-2.5 left-2.5 rounded-md bg-amber-500/95 px-2 py-0.5 font-display text-[10px] font-bold text-[#0b0d12]">
+                    VTT
+                  </div>
+                
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-3 space-y-2">
+                <h3 class="text-xs sm:text-sm font-bold text-white line-clamp-2 group-hover:text-amber-400 transition">ဂုတ်ထိပ်မီးရထား နောက်ဆုံးခရီး</h3>
+                <div class="flex items-center justify-between gap-1 text-[11px] text-slate-400">
+                  <span>2025 • 1 ပိုင်း</span>
+                  <span class="rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-slate-200">ပြီးဆုံး</span>
+                </div>
+              </div>
+            </article>
+          
+            <article data-id="sample-bagan-anime" class="group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-[#141824] transition hover:-translate-y-1 hover:border-amber-500/50 hover:shadow-xl flex flex-col">
+              <div class="relative aspect-[2/3] w-full overflow-hidden bg-[#0b0d12]">
+                
+          <svg viewBox="0 0 300 450" class="h-full w-full object-cover" role="img" aria-label="ပုဂံကြယ်စင်နှင့် လေတံခွန်">
+            <defs>
+              <linearGradient id="p_samplebagananime_grid" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1e1b4b"></stop>
+                <stop offset="58%" stop-color="#5b21b6"></stop>
+                <stop offset="100%" stop-color="#0b0d12"></stop>
+              </linearGradient>
+              <radialGradient id="p_samplebagananime_grid_r" cx="80%" cy="20%" r="55%">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"></stop>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="450" fill="url(#p_samplebagananime_grid)"></rect>
+            <rect width="300" height="450" fill="url(#p_samplebagananime_grid_r)"></rect>
+            <circle cx="236" cy="92" r="54" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2"></circle>
+            <polygon points="226,76 254,92 226,108" fill="#f59e0b" fill-opacity="0.45"></polygon>
+            <path d="M0 326 Q150 278 300 336 L300 450 L0 450 Z" fill="#0b0d12" fill-opacity="0.78"></path>
+            <text x="20" y="365" fill="#f59e0b" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STARLIGHT OVER BAGAN</text>
+            <foreignObject x="20" y="375" width="260" height="62">
+              <div xmlns="http://www.w3.org/1999/xhtml" style="color:#ffffff;font-family:'Noto Sans Myanmar',Inter,sans-serif;font-size:15px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+                ပုဂံကြယ်စင်နှင့် လေတံခွန်
+              </div>
+            </foreignObject>
+          </svg>
+        
+                <div class="absolute left-2.5 top-2.5 flex flex-wrap gap-1">
+                  <span class="rounded-lg bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-white">အန်နီမေးရှင်း</span>
+                  <span class="rounded-lg bg-amber-500 px-1.5 py-0.5 text-[10px] font-bold text-[#0b0d12]">နမူနာ</span>
+                </div>
+                
+                  <div class="absolute bottom-2.5 left-2.5 rounded-md bg-amber-500/95 px-2 py-0.5 font-display text-[10px] font-bold text-[#0b0d12]">
+                    ASS
+                  </div>
+                
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-3 space-y-2">
+                <h3 class="text-xs sm:text-sm font-bold text-white line-clamp-2 group-hover:text-amber-400 transition">ပုဂံကြယ်စင်နှင့် လေတံခွန်</h3>
+                <div class="flex items-center justify-between gap-1 text-[11px] text-slate-400">
+                  <span>2027 • 1 ပိုင်း</span>
+                  <span class="rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-slate-200">မကြာမီ</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+      <div id="emptyCatalogState" class="hidden rounded-3xl border border-dashed border-white/15 bg-[#141824]/70 px-6 py-14 text-center space-y-2">
+        <p class="text-sm sm:text-base font-bold text-white">ကိုက်ညီသော ဇာတ်ကား မတွေ့ရှိပါ</p>
+        <p class="text-xs text-slate-400">ရှာဖွေမှုစကားလုံး သို့မဟုတ် filter များကို ပြောင်းလဲကြည့်ပါ။</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Navigation Bar (ပင်မ, ရှာဖွေရန်, အသစ်တင်ရန်, သိမ်းဆည်းမှု) -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 border-t border-white/10 bg-[#0b0d12]/95 backdrop-blur-xl md:hidden" aria-label="မိုဘိုင်းလမ်းညွှန်">
+    <div class="grid grid-cols-4 gap-1 px-2 py-1.5">
+      <button type="button" data-mob-nav="home" class="mob-nav-btn flex flex-col items-center justify-center rounded-xl py-2 text-slate-400">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 3 10.5h2.5V20h5v-5.5h3V20h5v-9.5H21L12 3Z"></path></svg>
+        <span class="mt-0.5 text-[11px] font-medium">ပင်မ</span>
+      </button>
+      <button type="button" data-mob-nav="search" class="mob-nav-btn flex flex-col items-center justify-center rounded-xl py-2 text-slate-400 hover:text-white">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+        <span class="mt-0.5 text-[11px] font-medium">ရှာဖွေရန်</span>
+      </button>
+      <button type="button" data-mob-nav="add" class="mob-nav-btn flex flex-col items-center justify-center rounded-xl py-2 text-slate-400 hover:text-white">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M12 8v8M8 12h8"></path></svg>
+        <span class="mt-0.5 text-[11px] font-medium">အသစ်တင်ရန်</span>
+      </button>
+      <button type="button" data-mob-nav="storage" class="mob-nav-btn flex flex-col items-center justify-center rounded-xl py-2 hover:text-white text-amber-400">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+        <span class="mt-0.5 text-[11px] font-medium">သိမ်းဆည်းမှု</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== MODAL: ADD / EDIT MOVIE & SERIES ==================== -->
+  <div id="entryModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-3 sm:p-5 backdrop-blur-sm">
+    <div class="flex max-h-[92vh] w-full max-w-2xl flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#141824] shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-5 py-4">
+        <h3 id="entryModalTitle" class="text-base sm:text-lg font-bold text-white">အသစ်တင်ရန်</h3>
+        <button id="closeEntryModalBtn" type="button" class="rounded-xl p-2 text-slate-400 hover:bg-white/10 hover:text-white">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <form id="entryForm" class="flex-1 space-y-4 overflow-y-auto p-5">
+        <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+          <div>
+            <label for="fTitle" class="mb-1 block text-xs font-medium text-slate-300">ခေါင်းစဉ် (မြန်မာ) *</label>
+            <input id="fTitle" type="text" required="" placeholder="ဥပမာ - ရွှေမြို့တော်ည" class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3.5 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+          </div>
+          <div>
+            <label for="fOrigTitle" class="mb-1 block text-xs font-medium text-slate-300">မူရင်းခေါင်းစဉ် (Optional)</label>
+            <input id="fOrigTitle" type="text" placeholder="Original Title" class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3.5 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3.5 sm:grid-cols-3">
+          <div>
+            <label for="fCategory" class="mb-1 block text-xs font-medium text-slate-300">အမျိုးအစား</label>
+            <select id="fCategory" class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+              <option value="ဇာတ်လမ်းတွဲ">ဇာတ်လမ်းတွဲ</option>
+              <option value="ရုပ်ရှင်">ရုပ်ရှင်</option>
+              <option value="အန်နီမေးရှင်း">အန်နီမေးရှင်း</option>
+            </select>
+          </div>
+          <div>
+            <label for="fStatus" class="mb-1 block text-xs font-medium text-slate-300">အခြေအနေ</label>
+            <select id="fStatus" class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+              <option value="ပြသနေဆဲ">ပြသနေဆဲ</option>
+              <option value="ပြီးဆုံး">ပြီးဆုံး</option>
+              <option value="မကြာမီ">မကြာမီ</option>
+            </select>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <label for="fYear" class="mb-1 block text-xs font-medium text-slate-300">ခုနှစ်</label>
+            <input id="fYear" type="number" min="1950" max="2035" value="2026" class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+          </div>
+        </div>
+
+        <div>
+          <label for="fGenres" class="mb-1 block text-xs font-medium text-slate-300">Genres (ကော်မာခံ၍ ရေးပါ)</label>
+          <input id="fGenres" type="text" placeholder="Drama, Mystery, Thriller" class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3.5 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+        </div>
+
+        <div>
+          <label for="fSynopsis" class="mb-1 block text-xs font-medium text-slate-300">ဇာတ်လမ်းအကျဉ်း</label>
+          <textarea id="fSynopsis" rows="3" placeholder="ဇာတ်လမ်းအကြောင်းအရာ အကျဉ်းချုပ်..." class="w-full rounded-xl border border-white/10 bg-[#0b0d12] px-3.5 py-2.5 text-sm text-white focus:border-amber-500 focus:outline-none"></textarea>
+        </div>
+
+        <!-- Custom Poster URL or Local Image Upload (Data URL) -->
+        <div class="space-y-2.5 rounded-2xl border border-white/10 bg-[#0b0d12]/70 p-3.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-semibold text-slate-200">Poster ပုံ (မထည့်ပါက SVG Poster အလိုအလျောက် ဖန်တီးမည်)</span>
+            <button id="clearPosterBtn" type="button" class="text-[11px] font-medium text-amber-400 hover:underline">ပုံဖယ်ရှားမည်</button>
+          </div>
+          <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            <input id="fPosterUrl" type="url" placeholder="https://... Poster Image URL" class="w-full rounded-xl border border-white/10 bg-[#141824] px-3 py-2 text-xs text-white focus:border-amber-500 focus:outline-none">
+            <label class="flex cursor-pointer items-center justify-center rounded-xl border border-dashed border-amber-500/40 bg-[#141824] px-3 py-2 text-xs text-amber-200 hover:border-amber-400">
+              <span id="posterFileLabel">စက်ထဲမှ ပုံရွေးမည် (Data URL)</span>
+              <input id="fPosterFile" type="file" accept="image/*" class="hidden">
+            </label>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-2.5 border-t border-white/10 pt-4">
+          <button id="cancelEntryModalBtn" type="button" class="rounded-xl border border-white/10 px-4 py-2.5 text-xs font-medium text-slate-300 hover:bg-white/5">
+            မလုပ်တော့ပါ
+          </button>
+          <button type="submit" class="rounded-xl bg-amber-500 px-5 py-2.5 text-xs sm:text-sm font-bold text-[#0b0d12] hover:bg-amber-400">
+            သိမ်းဆည်းမည်
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: DETAIL & EPISODE MANAGER ==================== -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-3 sm:p-5 backdrop-blur-sm">
+    <div class="flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#141824] shadow-2xl">
+      <div class="flex items-center justify-between gap-2 border-b border-white/10 px-5 py-3.5">
+        <div class="flex items-center gap-2">
+          <span id="detailCatBadge" class="rounded-lg bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300"></span>
+          <span id="detailSampleBadge" class="hidden rounded-lg bg-amber-500 px-2 py-0.5 text-[11px] font-bold text-[#0b0d12]">နမူနာ</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button id="detailEditBtn" type="button" class="rounded-xl border border-white/10 bg-[#0b0d12] px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-amber-500/40">
+            ပြင်ဆင်မည်
+          </button>
+          <button id="detailDeleteBtn" type="button" class="rounded-xl border border-rose-500/30 bg-rose-950/30 px-3 py-1.5 text-xs font-medium text-rose-300 hover:bg-rose-900/40">
+            ဖျက်မည်
+          </button>
+          <button id="closeDetailModalBtn" type="button" class="ml-1 rounded-xl p-2 text-slate-400 hover:bg-white/10 hover:text-white">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="detailModalBody" class="flex-1 space-y-5 overflow-y-auto p-5">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: BUILT-IN VIDEO PLAYER ==================== -->
+  <div id="playerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/95 p-2 sm:p-4 backdrop-blur-md">
+    <div class="flex max-h-[96vh] w-full max-w-5xl flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#0b0d12] shadow-2xl">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-3 border-b border-white/10 bg-[#141824] px-4 py-3">
+        <div class="min-w-0">
+          <h3 id="playerTitle" class="truncate text-sm sm:text-base font-bold text-white"></h3>
+          <p id="playerMeta" class="truncate text-xs text-slate-400"></p>
+        </div>
+        <button id="closePlayerBtn" type="button" class="rounded-xl p-2 text-slate-300 hover:bg-white/10 hover:text-white shrink-0">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Video Viewport & Burmese Subtitle Overlay -->
+      <div class="relative aspect-video w-full bg-black overflow-hidden">
+        <video id="html5Video" controls="" playsinline="" class="h-full w-full bg-black"></video>
+        <iframe id="youtubeIframe" class="hidden h-full w-full border-0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+
+        <div id="noVideoNotice" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-b from-[#141824] to-black p-6 text-center">
+          <p class="text-sm sm:text-base font-bold text-white">ဗီဒီယိုဖိုင် သို့မဟုတ် URL မထည့်ရသေးပါ</p>
+          <p class="mt-1 max-w-md text-xs text-slate-400">
+            အောက်ပါ Cue List မှ စာကြောင်းများကို နှိပ်၍ စာတန်းထိုး overlay ကို စမ်းသပ်နိုင်ပြီး၊ Episode Manager မှ MP4/WebM သို့မဟုတ် YouTube URL/ID ထည့်နိုင်ပါသည်။
+          </p>
+        </div>
+
+        <!-- Burmese Subtitle Overlay -->
+        <div class="pointer-events-none absolute inset-x-4 bottom-12 sm:bottom-14 z-20 flex justify-center text-center">
+          <div id="subtitleOverlayText" class="hidden max-w-[92%] whitespace-pre-line rounded-xl bg-black/75 px-3.5 py-1.5 font-medium text-white shadow-2xl ring-1 ring-white/10"></div>
+        </div>
+      </div>
+
+      <!-- Episode Switcher Strip -->
+      <div id="playerEpisodeStrip" class="hidden border-t border-white/10 bg-[#10141f] px-4 py-2 overflow-x-auto">
+        <!-- Episode buttons injected by JS -->
+      </div>
+
+      <!-- Subtitle Controls Bar (ON/OFF, S/M/L, Offset -5s to +5s in 0.5s steps, Cue List) -->
+      <div class="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#141824] px-4 py-2.5 text-xs">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="subToggleBtn" type="button" class="rounded-lg border border-amber-500/40 bg-amber-500/20 px-2.5 py-1.5 font-semibold text-amber-300">
+            စာတန်းထိုး: ON
+          </button>
+
+          <!-- S / M / L Font Size Control -->
+          <div class="flex items-center gap-0.5 rounded-lg border border-white/10 bg-[#0b0d12] p-0.5" role="group" aria-label="စာလုံးအရွယ်အစား">
+            <button type="button" data-subsize="S" class="sub-size-btn rounded px-2.5 py-1 text-[11px] font-semibold text-slate-300 hover:bg-white/10">S</button>
+            <button type="button" data-subsize="M" class="sub-size-btn rounded px-2.5 py-1 text-[11px] font-semibold bg-amber-500 text-[#0b0d12]">M</button>
+            <button type="button" data-subsize="L" class="sub-size-btn rounded px-2.5 py-1 text-[11px] font-semibold text-slate-300 hover:bg-white/10">L</button>
+          </div>
+
+          <!-- Timing Offset (-5s to +5s in 0.5s steps) -->
+          <div class="flex items-center gap-1 rounded-lg border border-white/10 bg-[#0b0d12] px-2 py-1">
+            <span class="text-[11px] text-slate-400">Offset:</span>
+            <button id="offsetMinusBtn" type="button" class="rounded bg-white/10 px-1.5 py-0.5 font-display text-[11px] text-white hover:bg-white/20">-0.5s</button>
+            <span id="offsetValueLabel" class="min-w-[44px] text-center font-display text-[11px] font-semibold text-amber-300">0.0s</span>
+            <button id="offsetPlusBtn" type="button" class="rounded bg-white/10 px-1.5 py-0.5 font-display text-[11px] text-white hover:bg-white/20">+0.5s</button>
+          </div>
+
+          <label class="cursor-pointer rounded-lg border border-white/10 bg-[#0b0d12] px-2.5 py-1.5 text-[11px] text-slate-200 hover:border-amber-500/40">
+            .SRT/.ASS/.VTT တင်မည်
+            <input id="playerSubFileInput" type="file" accept=".srt,.ass,.ssa,.vtt,text/plain" class="hidden">
+          </label>
+        </div>
+
+        <button id="cueListToggleBtn" type="button" class="rounded-lg border border-white/10 bg-[#0b0d12] px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-amber-500/40">
+          Cue List
+        </button>
+      </div>
+
+      <!-- Interactive Clickable Cue List -->
+      <div id="cueListDrawer" class="hidden max-h-48 overflow-y-auto border-t border-white/10 bg-[#0b0d12] p-3 space-y-1">
+        <!-- Cues injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DRAWER: သိမ်းဆည်းမှု / BACKUP & PUBLISH ==================== -->
+  <div id="storageDrawer" class="fixed inset-0 z-50 justify-end bg-black/75 backdrop-blur-sm flex">
+    <div class="flex h-full w-full max-w-md flex-col border-l border-white/15 bg-[#141824] shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-5 py-4">
+        <div>
+          <h3 class="text-base font-bold text-white">သိမ်းဆည်းမှု နှင့် Publish</h3>
+          <p class="text-[11px] text-slate-400">Backup ထုတ်ခြင်း၊ ပြန်သွင်းခြင်းနှင့် ကိုယ်ပိုင် host တင်ရန်</p>
+        </div>
+        <button id="closeStorageDrawerBtn" type="button" class="rounded-xl p-2 text-slate-400 hover:bg-white/10 hover:text-white">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div class="flex-1 space-y-4 overflow-y-auto p-5 text-xs">
+        <!-- Storage Stats -->
+        <div class="rounded-2xl border border-white/10 bg-[#0b0d12] p-4 space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-slate-400">စုစုပေါင်း ဇာတ်ကားများ</span>
+            <span id="statTitles" class="font-display font-bold text-amber-400">3</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-slate-400">စုစုပေါင်း အပိုင်းများ</span>
+            <span id="statEpisodes" class="font-display font-bold text-white">4</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-slate-400">localStorage အရွယ်အစား</span>
+            <span id="statSize" class="font-display font-semibold text-slate-300">3 KB</span>
+          </div>
+        </div>
+
+        <!-- JSON Backup Export / Import -->
+        <div class="rounded-2xl border border-white/10 bg-[#0b0d12] p-4 space-y-3">
+          <h4 class="text-sm font-bold text-white">JSON Backup</h4>
+          <p class="text-slate-400 leading-relaxed">
+            သင့်ဇာတ်ကားစာရင်း၊ အပိုင်းအချက်အလက်နှင့် မြန်မာစာတန်းထိုးများကို JSON ဖိုင်အဖြစ် သိမ်းဆည်းထားပြီး အခြားဖုန်း/ကွန်ပျူတာတွင် ပြန်သွင်းနိုင်ပါသည်။
+          </p>
+          <div class="grid grid-cols-2 gap-2.5">
+            <button id="exportJsonBtn" type="button" class="rounded-xl bg-amber-500/20 border border-amber-500/40 px-3 py-2.5 font-semibold text-amber-300 hover:bg-amber-500/30">
+              Export JSON
+            </button>
+            <label class="cursor-pointer flex items-center justify-center rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-3 py-2.5 font-semibold text-emerald-300 hover:bg-emerald-500/25">
+              Import JSON
+              <input id="importJsonInput" type="file" accept=".json,application/json" class="hidden">
+            </label>
+          </div>
+        </div>
+
+        <!-- One-click Standalone HTML Download -->
+        <div class="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 space-y-3">
+          <h4 class="text-sm font-bold text-amber-200">Static Host ပေါ် တိုက်ရိုက်တင်ရန်</h4>
+          <p class="text-amber-100/80 leading-relaxed">
+            ဤ HTML ဖိုင်ကို ဒေါင်းလုဒ်ဆွဲပြီး GitHub Pages, Netlify သို့မဟုတ် Cloudflare Pages ပေါ် တင်လိုက်ရုံဖြင့် ကိုယ်ပိုင် link ဖြင့် ဖုန်း/ကွန်ပျူတာတိုင်းမှ သုံးနိုင်ပါသည်။
+          </p>
+          <button id="downloadHtmlBtn" type="button" class="w-full rounded-xl bg-amber-500 px-4 py-3 text-xs sm:text-sm font-bold text-[#0b0d12] shadow-lg shadow-amber-950/40 hover:bg-amber-400">
+            index.html ဒေါင်းလုဒ်ဆွဲရန်
+          </button>
+        </div>
+
+        <!-- Reset Samples -->
+        <div class="rounded-2xl border border-white/10 bg-[#0b0d12] p-4 space-y-2.5">
+          <h4 class="text-sm font-bold text-white">နမူနာဒေတာ ပြန်လည်ထည့်သွင်းရန်</h4>
+          <p class="text-slate-400">မူလ နမူနာ ၃ ကား (badge: နမူနာ) ကို စာရင်းထဲ ပြန်ထည့်ပေးပါမည်။</p>
+          <button id="resetSamplesBtn" type="button" class="w-full rounded-xl border border-white/15 bg-[#141824] px-3 py-2 font-medium text-slate-200 hover:border-amber-500/40">
+            နမူနာ ၃ ကား ပြန်ထည့်မည်
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Dialog -->
+  <div id="confirmDialog" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-sm rounded-2xl border border-white/15 bg-[#141824] p-5 shadow-2xl space-y-4">
+      <h4 class="text-base font-bold text-white">အတည်ပြုပါ</h4>
+      <p id="confirmDialogMsg" class="text-xs leading-relaxed text-slate-300"></p>
+      <div class="flex justify-end gap-2">
+        <button id="confirmCancelBtn" type="button" class="rounded-xl border border-white/10 px-4 py-2 text-xs text-slate-300 hover:bg-white/5">မလုပ်တော့ပါ</button>
+        <button id="confirmAcceptBtn" type="button" class="rounded-xl bg-rose-600 px-4 py-2 text-xs font-semibold text-white hover:bg-rose-500">ဖျက်မည်</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toastStack" class="pointer-events-none fixed right-4 top-20 z-[70] flex flex-col gap-2"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const STORAGE_KEY = 'cinebox_mm_portal_v2';
+      const CATEGORIES = ['အားလုံး', 'ဇာတ်လမ်းတွဲ', 'ရုပ်ရှင်', 'အန်နီမေးရှင်း'];
+      const STATUSES = ['အားလုံး', 'ပြသနေဆဲ', 'ပြီးဆုံး', 'မကြာမီ'];
+      const SUB_SIZES = { S: 16, M: 21, L: 27 };
+
+      // Attach dynamic Web App Manifest metadata for mobile installability
+      function registerDynamicManifest() {
+        try {
+          const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="40" fill="#0b0d12"/><rect x="16" y="16" width="160" height="160" rx="32" fill="#f59e0b"/><path d="M76 62l56 34-56 34V62z" fill="#0b0d12"/></svg>`;
+          const iconUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(iconSvg)}`;
+          const manifest = {
+            name: 'CineBox MM — ရုပ်ရှင်နှင့် ဇာတ်လမ်းတွဲ Portal',
+            short_name: 'CineBox MM',
+            lang: 'my',
+            start_url: '.',
+            display: 'standalone',
+            background_color: '#0b0d12',
+            theme_color: '#f59e0b',
+            icons: [
+              { src: iconUrl, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' }
+            ]
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+          const link = document.createElement('link');
+          link.rel = 'manifest';
+          link.href = URL.createObjectURL(blob);
+          document.head.appendChild(link);
+        } catch (err) {
+          console.warn('Dynamic manifest skipped:', err);
+        }
+      }
+
+      // Session-only local video object URLs
+      const sessionLocalVideos = new Map();
+
+      // 3 clearly marked sample entries (badge: နမူနာ)
+      function getSampleCatalog() {
+        return [
+          {
+            id: 'sample-mdy-chronicle',
+            isSample: true,
+            title: 'မန္တလေးညနေခင်း လျှို့ဝှက်ချက်',
+            originalTitle: 'Dusk Over Mandalay',
+            category: 'ဇာတ်လမ်းတွဲ',
+            status: 'ပြသနေဆဲ',
+            year: 2026,
+            genres: ['Mystery', 'Drama', 'Thriller'],
+            synopsis: 'ဧရာဝတီမြစ်ကမ်းဘေးရှိ ရှေးဟောင်းစာကြည့်တိုက်တစ်ခုမှ ပျောက်ဆုံးသွားသော ဓာတ်ပုံဖလင်လိပ်များကို စုံထောက်တစ်ဦးက လိုက်လံဖော်ထုတ်သည့် နမူနာဇာတ်လမ်းတွဲ။',
+            posterUrl: '',
+            palette: ['#2c1810', '#b45309', '#f59e0b'],
+            episodes: [
+              {
+                id: 'ep-sample-1',
+                number: 1,
+                title: 'ပထမဆုံး ဖလင်လိပ်',
+                duration: '44:10',
+                videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
+                localVideoKey: '',
+                subtitleFormat: 'SRT',
+                subtitleCues: [
+                  { start: 0, end: 4.0, text: '[နမူနာ မြန်မာစာတန်းထိုး — SRT]\nမန္တလေးတောင်ခြေက ညနေခင်းဟာ အမြဲတမ်း တိတ်ဆိတ်နေတတ်တယ်။' },
+                  { start: 4.5, end: 9.0, text: 'ဒါပေမဲ့ ဒီနေ့ည စာကြည့်တိုက်ထဲမှာ မီးရောင်တစ်ခု လင်းနေခဲ့တယ်။' },
+                  { start: 9.5, end: 14.5, text: '“ဒီဖလင်လိပ်ကို နှစ်ပေါင်းများစွာ ဘယ်သူမှ မဖွင့်ကြည့်ရသေးဘူး။”' }
+                ]
+              },
+              {
+                id: 'ep-sample-2',
+                number: 2,
+                title: 'မြစ်ဆိပ်က ခြေရာများ',
+                duration: '46:25',
+                videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4',
+                localVideoKey: '',
+                subtitleFormat: 'ASS',
+                subtitleCues: [
+                  { start: 0, end: 4.2, text: '[နမူနာ မြန်မာစာတန်းထိုး — ASS]\nမနက်ခင်း မြူနှင်းတွေကြားမှာ ဂေါဝိန်ဆိပ်ကမ်းက စတင်လှုပ်ရှားလာပြီ။' },
+                  { start: 4.6, end: 9.8, text: 'သဲလွန်စအားလုံးက တစ်နေရာတည်းကိုပဲ ညွှန်ပြနေတယ်။' }
+                ]
+              }
+            ]
+          },
+          {
+            id: 'sample-gokteik-movie',
+            isSample: true,
+            title: 'ဂုတ်ထိပ်မီးရထား နောက်ဆုံးခရီး',
+            originalTitle: 'Last Train Across Gokteik',
+            category: 'ရုပ်ရှင်',
+            status: 'ပြီးဆုံး',
+            year: 2025,
+            genres: ['Action', 'Adventure', 'Mystery'],
+            synopsis: 'မိုးသည်းထန်သောညတစ်ညတွင် ရှမ်းကုန်းမြင့်သို့ ဦးတည်ထွက်ခွာလာသည့် ညရထားပေါ်၌ မထင်မှတ်ထားသော အချိန်ကွဲလွဲမှုတစ်ခု ဖြစ်ပွားခဲ့သည့် နမူနာရုပ်ရှင်။',
+            posterUrl: '',
+            palette: ['#111827', '#1e3a8a', '#f59e0b'],
+            episodes: [
+              {
+                id: 'ep-gokteik-full',
+                number: 1,
+                title: 'ဇာတ်ကားအပြည့်အစုံ',
+                duration: '1:52:00',
+                videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+                localVideoKey: '',
+                subtitleFormat: 'VTT',
+                subtitleCues: [
+                  { start: 0, end: 4.0, text: '[နမူနာ မြန်မာစာတန်းထိုး — VTT]\nရထားဥဩသံက တောင်ကြားတစ်ခုလုံးကို ပဲ့တင်ထပ်သွားတယ်။' },
+                  { start: 4.4, end: 9.2, text: '“တံတားပေါ် မရောက်ခင် အရှိန်လျှော့ပါ!”' }
+                ]
+              }
+            ]
+          },
+          {
+            id: 'sample-bagan-anime',
+            isSample: true,
+            title: 'ပုဂံကြယ်စင်နှင့် လေတံခွန်',
+            originalTitle: 'Starlight Over Bagan',
+            category: 'အန်နီမေးရှင်း',
+            status: 'မကြာမီ',
+            year: 2027,
+            genres: ['Fantasy', 'Adventure', 'Drama'],
+            synopsis: 'ရှေးဟောင်းစေတီများကြားတွင် လေတံခွန်လွှတ်ရင်း ကြယ်တာရာမြေပုံတစ်ခုကို ရှာဖွေတွေ့ရှိခဲ့သော လူငယ်လေးတစ်ဦး၏ နမူနာအန်နီမေးရှင်း။',
+            posterUrl: '',
+            palette: ['#1e1b4b', '#5b21b6', '#f59e0b'],
+            episodes: [
+              {
+                id: 'ep-bagan-trailer',
+                number: 1,
+                title: 'အထူးအမြည်း (Teaser)',
+                duration: '02:30',
+                videoUrl: '',
+                localVideoKey: '',
+                subtitleFormat: 'ASS',
+                subtitleCues: [
+                  { start: 0, end: 4.2, text: '[နမူနာ စာတန်းထိုး — ASS]\nနေဝင်ဆည်းဆာချိန်တိုင်း ပုဂံကောင်းကင်မှာ အလင်းတန်းလေးတွေ ပေါ်လာတတ်တယ်။' },
+                  { start: 4.6, end: 9.2, text: 'မကြာမီ CineBox MM တွင် ကြည့်ရှုနိုင်ပါပြီ။' }
+                ]
+              }
+            ]
+          }
+        ];
+      }
+
+      const state = {
+        catalog: [],
+        category: 'အားလုံး',
+        status: 'အားလုံး',
+        genre: 'အားလုံး',
+        search: '',
+        editingItemId: null,
+        draftPosterUrl: '',
+        activeDetailId: null,
+        editingEpisodeId: null,
+        draftEpLocalKey: '',
+        draftEpSubFormat: '',
+        draftEpSubCues: [],
+        player: {
+          item: null,
+          episodeId: null,
+          cues: [],
+          subtitleOn: true,
+          sizeKey: 'M',
+          offset: 0,
+          isYouTube: false
+        }
+      };
+
+      const $ = (id) => document.getElementById(id);
+
+      function escapeHtml(value) {
+        return String(value ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function toast(message, type = 'info') {
+        const tone = {
+          info: 'border-white/15 bg-[#141824] text-white',
+          success: 'border-emerald-500/40 bg-emerald-950/95 text-emerald-100',
+          warn: 'border-amber-500/40 bg-amber-950/95 text-amber-100',
+          error: 'border-rose-500/40 bg-rose-950/95 text-rose-100'
+        };
+        const el = document.createElement('div');
+        el.className = `pointer-events-auto max-w-xs rounded-xl border px-4 py-2.5 text-xs font-medium shadow-2xl transition ${tone[type] || tone.info}`;
+        el.textContent = message;
+        $('toastStack').appendChild(el);
+        setTimeout(() => {
+          el.classList.add('opacity-0');
+          setTimeout(() => el.remove(), 220);
+        }, 3000);
+      }
+
+      function confirmAction(message) {
+        return new Promise((resolve) => {
+          $('confirmDialogMsg').textContent = message;
+          $('confirmDialog').classList.remove('hidden');
+          $('confirmDialog').classList.add('flex');
+          const finish = (val) => {
+            $('confirmDialog').classList.add('hidden');
+            $('confirmDialog').classList.remove('flex');
+            $('confirmAcceptBtn').onclick = null;
+            $('confirmCancelBtn').onclick = null;
+            resolve(val);
+          };
+          $('confirmAcceptBtn').onclick = () => finish(true);
+          $('confirmCancelBtn').onclick = () => finish(false);
+        });
+      }
+
+      function loadCatalog() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) {
+            state.catalog = getSampleCatalog();
+            saveCatalog(true);
+            return;
+          }
+          const data = JSON.parse(raw);
+          state.catalog = Array.isArray(data) ? data : getSampleCatalog();
+        } catch (err) {
+          state.catalog = getSampleCatalog();
+        }
+      }
+
+      function saveCatalog(silent = false) {
+        try {
+          const json = JSON.stringify(state.catalog);
+          localStorage.setItem(STORAGE_KEY, json);
+          updateStorageStats(json.length);
+        } catch (err) {
+          if (!silent) {
+            toast('localStorage သိုလှောင်မှု ပြည့်နေပါသည်။ Export JSON ထုတ်သိမ်းထားပါ။', 'warn');
+          }
+        }
+      }
+
+      function updateStorageStats(bytes) {
+        const epTotal = state.catalog.reduce((sum, item) => sum + (item.episodes?.length || 0), 0);
+        $('statTitles').textContent = String(state.catalog.length);
+        $('statEpisodes').textContent = String(epTotal);
+        $('statSize').textContent = `${Math.round((bytes || 0) / 1024)} KB`;
+      }
+
+      function pickPalette(seed) {
+        const palettes = [
+          ['#2c1810', '#b45309', '#f59e0b'],
+          ['#0f172a', '#1d4ed8', '#f59e0b'],
+          ['#1e1b4b', '#6d28d9', '#f59e0b'],
+          ['#064e3b', '#047857', '#fbbf24'],
+          ['#3b0a2a', '#9f1239', '#f59e0b']
+        ];
+        let h = 0;
+        for (let i = 0; i < (seed || '').length; i++) {
+          h = (h * 31 + seed.charCodeAt(i)) | 0;
+        }
+        return palettes[Math.abs(h) % palettes.length];
+      }
+
+      function svgPosterMarkup(item, suffix = 'card') {
+        const [c1, c2, c3] = item.palette || pickPalette(item.title);
+        const gid = `p_${String(item.id).replace(/[^a-zA-Z0-9]/g, '')}_${suffix}`;
+        const title = escapeHtml(item.title);
+        const sub = escapeHtml((item.originalTitle || item.category || '').toUpperCase().slice(0, 24));
+        return `
+          <svg viewBox="0 0 300 450" class="h-full w-full object-cover" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="${gid}" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="${c1}" />
+                <stop offset="58%" stop-color="${c2}" />
+                <stop offset="100%" stop-color="#0b0d12" />
+              </linearGradient>
+              <radialGradient id="${gid}_r" cx="80%" cy="20%" r="55%">
+                <stop offset="0%" stop-color="${c3}" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="${c3}" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="300" height="450" fill="url(#${gid})" />
+            <rect width="300" height="450" fill="url(#${gid}_r)" />
+            <circle cx="236" cy="92" r="54" fill="none" stroke="${c3}" stroke-opacity="0.35" stroke-width="2" />
+            <polygon points="226,76 254,92 226,108" fill="${c3}" fill-opacity="0.45" />
+            <path d="M0 326 Q150 278 300 336 L300 450 L0 450 Z" fill="#0b0d12" fill-opacity="0.78" />
+            <text x="20" y="365" fill="${c3}" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">${sub}</text>
+            <foreignObject x="20" y="375" width="260" height="62">
+              <div xmlns="http://www.w3.org/1999/xhtml" style="color:#ffffff;font-family:'Noto Sans Myanmar',Inter,sans-serif;font-size:15px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+                ${title}
+              </div>
+            </foreignObject>
+          </svg>
+        `;
+      }
+
+      function renderPoster(item, suffix = 'card') {
+        if (item.posterUrl) {
+          return `
+            <img src="${escapeHtml(item.posterUrl)}" alt="${escapeHtml(item.title)}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <div class="hidden h-full w-full">${svgPosterMarkup(item, suffix)}</div>
+          `;
+        }
+        return svgPosterMarkup(item, suffix);
+      }
+
+      // Timestamp & Subtitle Parser (.srt, .ass stripping {...} and handling \N, .vtt)
+      function toSeconds(raw) {
+        const s = String(raw || '').trim().replace(',', '.');
+        const parts = s.split(':').map(Number);
+        if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+        if (parts.length === 2) return parts[0] * 60 + parts[1];
+        return 0;
+      }
+
+      function formatTime(sec) {
+        const s = Math.max(0, Math.floor(sec || 0));
+        const h = Math.floor(s / 3600);
+        const m = Math.floor((s % 3600) / 60);
+        const r = s % 60;
+        const p = (n) => String(n).padStart(2, '0');
+        return h > 0 ? `${p(h)}:${p(m)}:${p(r)}` : `${p(m)}:${p(r)}`;
+      }
+
+      function parseSubtitle(content, filename = '') {
+        const ext = (filename.split('.').pop() || '').toLowerCase();
+        const text = String(content || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+
+        if (ext === 'ass' || ext === 'ssa' || /\[events\]/i.test(text)) {
+          const cues = [];
+          let inEvents = false;
+          let cols = ['layer', 'start', 'end', 'style', 'name', 'marginl', 'marginr', 'marginv', 'effect', 'text'];
+          for (const rawLine of text.split('\n')) {
+            const line = rawLine.trim();
+            if (/^\[events\]$/i.test(line)) {
+              inEvents = true;
+              continue;
+            }
+            if (line.startsWith('[') && line.endsWith(']')) {
+              inEvents = false;
+              continue;
+            }
+            if (!inEvents) continue;
+            if (/^format:/i.test(line)) {
+              cols = line.slice(7).split(',').map((c) => c.trim().toLowerCase());
+              continue;
+            }
+            if (/^dialogue:/i.test(line)) {
+              const payload = line.slice(9).trim();
+              const textCol = cols.indexOf('text');
+              const splitCount = textCol >= 0 ? textCol : 9;
+              const fields = [];
+              let rest = payload;
+              for (let i = 0; i < splitCount; i++) {
+                const idx = rest.indexOf(',');
+                if (idx === -1) break;
+                fields.push(rest.slice(0, idx).trim());
+                rest = rest.slice(idx + 1);
+              }
+              const sIdx = cols.indexOf('start');
+              const eIdx = cols.indexOf('end');
+              const start = toSeconds(fields[sIdx >= 0 ? sIdx : 1]);
+              const end = toSeconds(fields[eIdx >= 0 ? eIdx : 2]);
+              const clean = rest
+                .replace(/\{[^}]*\}/g, '')
+                .replace(/\\N/g, '\n')
+                .replace(/\\n/g, '\n')
+                .replace(/\\h/g, ' ')
+                .trim();
+              if (clean && end >= start) cues.push({ start, end, text: clean });
+            }
+          }
+          return { format: 'ASS', cues: cues.sort((a, b) => a.start - b.start) };
+        }
+
+        const isVtt = ext === 'vtt' || /^WEBVTT/i.test(text.trim());
+        const cues = [];
+        for (const block of text.split(/\n{2,}/)) {
+          const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
+          if (!lines.length || /^WEBVTT/i.test(lines[0]) || /^NOTE/i.test(lines[0])) continue;
+          const tIdx = lines.findIndex((l) => l.includes('-->'));
+          if (tIdx === -1) continue;
+          const [rawStart, rawEnd] = lines[tIdx].split('-->').map((p) => p.trim().split(' ')[0]);
+          const start = toSeconds(rawStart);
+          const end = toSeconds(rawEnd);
+          const body = lines
+            .slice(tIdx + 1)
+            .join('\n')
+            .replace(/<[^>]+>/g, '')
+            .replace(/\{[^}]*\}/g, '')
+            .replace(/\\N/g, '\n')
+            .trim();
+          if (body && end >= start) cues.push({ start, end, text: body });
+        }
+        return { format: isVtt ? 'VTT' : 'SRT', cues: cues.sort((a, b) => a.start - b.start) };
+      }
+
+      // Accepts either full YouTube URL or bare 11-character YouTube ID
+      function resolveYouTubeEmbed(input) {
+        const raw = String(input || '').trim();
+        if (!raw) return '';
+        if (/^[a-zA-Z0-9_-]{11}$/.test(raw)) {
+          return `https://www.youtube.com/embed/${raw}?autoplay=1`;
+        }
+        try {
+          const u = new URL(raw);
+          if (u.hostname.includes('youtu.be')) {
+            const id = u.pathname.replace('/', '').trim();
+            return id ? `https://www.youtube.com/embed/${id}?autoplay=1` : '';
+          }
+          if (u.hostname.includes('youtube.com')) {
+            if (u.pathname.startsWith('/embed/')) return raw;
+            const id = u.searchParams.get('v');
+            if (id) return `https://www.youtube.com/embed/${id}?autoplay=1`;
+          }
+        } catch (_) {
+          return '';
+        }
+        return '';
+      }
+
+      function getFilteredItems() {
+        const q = state.search.trim().toLowerCase();
+        return state.catalog.filter((item) => {
+          if (state.category !== 'အားလုံး' && item.category !== state.category) return false;
+          if (state.status !== 'အားလုံး' && item.status !== state.status) return false;
+          if (state.genre !== 'အားလုံး' && !(item.genres || []).includes(state.genre)) return false;
+          if (q) {
+            const target = [item.title, item.originalTitle, String(item.year), ...(item.genres || [])]
+              .join(' ')
+              .toLowerCase();
+            if (!target.includes(q)) return false;
+          }
+          return true;
+        });
+      }
+
+      function renderHero() {
+        const featured = state.catalog[0];
+        const box = $('heroBanner');
+        if (!featured) {
+          box.innerHTML = `
+            <div class="p-8 text-center space-y-3">
+              <h1 class="text-xl font-bold text-white">CineBox MM မှ ကြိုဆိုပါသည်</h1>
+              <p class="text-xs text-slate-400">ရုပ်ရှင် သို့မဟုတ် ဇာတ်လမ်းတွဲ အသစ်တင်ပြီး စတင်အသုံးပြုပါ။</p>
+              <button type="button" onclick="document.getElementById('topAddBtn').click()" class="rounded-xl bg-amber-500 px-5 py-2.5 text-xs font-bold text-[#0b0d12]">+ အသစ်တင်ရန်</button>
+            </div>
+          `;
+          return;
+        }
+        const epCount = featured.episodes?.length || 0;
+        box.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-6 p-5 sm:p-8 bg-gradient-to-r from-[#0b0d12] via-[#141824] to-[#1d2336]">
+            <div class="md:col-span-8 space-y-3.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="rounded-full bg-amber-500 px-3 py-0.5 font-bold text-[#0b0d12]">အထူးပြသချက်</span>
+                ${featured.isSample ? '<span class="rounded-full border border-amber-400/50 bg-amber-500/15 px-2.5 py-0.5 font-semibold text-amber-300">နမူနာ</span>' : ''}
+                <span class="rounded-full bg-white/10 px-2.5 py-0.5 text-slate-200">${escapeHtml(featured.category)}</span>
+                <span class="rounded-full bg-white/5 px-2.5 py-0.5 text-slate-300">${escapeHtml(featured.status)}</span>
+                <span class="text-slate-400">${escapeHtml(featured.year)} • ${epCount} ပိုင်း</span>
+              </div>
+              <div>
+                <h1 class="text-xl sm:text-3xl font-extrabold text-white leading-snug">${escapeHtml(featured.title)}</h1>
+                ${featured.originalTitle ? `<p class="font-display text-xs sm:text-sm text-slate-400">${escapeHtml(featured.originalTitle)}</p>` : ''}
+              </div>
+              <p class="max-w-2xl text-xs sm:text-sm text-slate-300 line-clamp-3">${escapeHtml(featured.synopsis || '')}</p>
+              <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                <button id="heroPlayBtn" type="button" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-5 py-2.5 text-xs sm:text-sm font-bold text-[#0b0d12] shadow-lg shadow-amber-950/40 hover:bg-amber-400">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  <span>ကြည့်ရှုမည်</span>
+                </button>
+                <button id="heroManageBtn" type="button" class="rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-xs sm:text-sm font-medium text-white hover:bg-white/10">
+                  အပိုင်းများ စီမံမည်
+                </button>
+              </div>
+            </div>
+            <div class="hidden md:block md:col-span-4">
+              <div class="mx-auto aspect-[2/3] w-44 lg:w-48 overflow-hidden rounded-2xl border border-white/15 shadow-2xl">
+                ${renderPoster(featured, 'hero')}
+              </div>
+            </div>
+          </div>
+        `;
+        $('heroPlayBtn').onclick = () => {
+          const firstEp = featured.episodes?.[0];
+          if (firstEp) openPlayer(featured, firstEp.id);
+          else openDetailModal(featured.id);
+        };
+        $('heroManageBtn').onclick = () => openDetailModal(featured.id);
+      }
+
+      function renderFilters() {
+        $('categoryTabs').innerHTML = CATEGORIES.map((cat) => {
+          const active = state.category === cat;
+          return `<button type="button" data-cat="${cat}" class="shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
+            active ? 'bg-amber-500 text-[#0b0d12]' : 'bg-[#0b0d12] text-slate-300 hover:bg-white/10 hover:text-white'
+          }">${cat}</button>`;
+        }).join('');
+        $('categoryTabs').querySelectorAll('button').forEach((b) => {
+          b.onclick = () => {
+            state.category = b.dataset.cat;
+            renderAll();
+          };
+        });
+
+        $('statusFilterGroup').innerHTML = STATUSES.map((st) => {
+          const active = state.status === st;
+          return `<button type="button" data-status="${st}" class="shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium transition ${
+            active ? 'bg-amber-500/20 text-amber-300 font-semibold' : 'text-slate-400 hover:text-white'
+          }">${st}</button>`;
+        }).join('');
+        $('statusFilterGroup').querySelectorAll('button').forEach((b) => {
+          b.onclick = () => {
+            state.status = b.dataset.status;
+            renderAll();
+          };
+        });
+
+        const genres = new Set(['အားလုံး']);
+        state.catalog.forEach((item) => (item.genres || []).forEach((g) => genres.add(g)));
+        $('genrePills').innerHTML = Array.from(genres).map((g) => {
+          const active = state.genre === g;
+          return `<button type="button" data-genre="${escapeHtml(g)}" class="shrink-0 rounded-full border px-3 py-1 text-xs transition ${
+            active
+              ? 'border-amber-500 bg-amber-500/20 text-amber-200 font-semibold'
+              : 'border-white/10 bg-[#0b0d12] text-slate-300 hover:border-white/25'
+          }">${escapeHtml(g)}</button>`;
+        }).join('');
+        $('genrePills').querySelectorAll('button').forEach((b) => {
+          b.onclick = () => {
+            state.genre = b.dataset.genre;
+            renderAll();
+          };
+        });
+      }
+
+      function renderCatalog() {
+        const list = getFilteredItems();
+        $('catalogCountBadge').textContent = `${list.length} ခု`;
+        const hasFilter =
+          state.category !== 'အားလုံး' ||
+          state.status !== 'အားလုံး' ||
+          state.genre !== 'အားလုံး' ||
+          state.search.trim() !== '';
+        $('resetFiltersBtn').classList.toggle('hidden', !hasFilter);
+
+        if (!list.length) {
+          $('catalogGrid').innerHTML = '';
+          $('emptyCatalogState').classList.remove('hidden');
+          return;
+        }
+        $('emptyCatalogState').classList.add('hidden');
+
+        $('catalogGrid').innerHTML = list.map((item) => {
+          const subFormats = Array.from(
+            new Set((item.episodes || []).map((e) => e.subtitleFormat).filter(Boolean))
+          );
+          return `
+            <article data-id="${escapeHtml(item.id)}" class="group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-[#141824] transition hover:-translate-y-1 hover:border-amber-500/50 hover:shadow-xl flex flex-col">
+              <div class="relative aspect-[2/3] w-full overflow-hidden bg-[#0b0d12]">
+                ${renderPoster(item, 'grid')}
+                <div class="absolute left-2.5 top-2.5 flex flex-wrap gap-1">
+                  <span class="rounded-lg bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-white">${escapeHtml(item.category)}</span>
+                  ${item.isSample ? '<span class="rounded-lg bg-amber-500 px-1.5 py-0.5 text-[10px] font-bold text-[#0b0d12]">နမူနာ</span>' : ''}
+                </div>
+                ${subFormats.length ? `
+                  <div class="absolute bottom-2.5 left-2.5 rounded-md bg-amber-500/95 px-2 py-0.5 font-display text-[10px] font-bold text-[#0b0d12]">
+                    ${escapeHtml(subFormats.join(' / '))}
+                  </div>
+                ` : ''}
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-3 space-y-2">
+                <h3 class="text-xs sm:text-sm font-bold text-white line-clamp-2 group-hover:text-amber-400 transition">${escapeHtml(item.title)}</h3>
+                <div class="flex items-center justify-between gap-1 text-[11px] text-slate-400">
+                  <span>${escapeHtml(item.year)} • ${item.episodes?.length || 0} ပိုင်း</span>
+                  <span class="rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-slate-200">${escapeHtml(item.status)}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        $('catalogGrid').querySelectorAll('article').forEach((el) => {
+          el.onclick = () => openDetailModal(el.dataset.id);
+        });
+      }
+
+      function renderAll() {
+        renderHero();
+        renderFilters();
+        renderCatalog();
+        updateStorageStats(JSON.stringify(state.catalog).length);
+      }
+
+      // Entry Modal (Add / Edit Movie & Series)
+      function openEntryModal(item = null) {
+        state.editingItemId = item ? item.id : null;
+        state.draftPosterUrl = item ? (item.posterUrl || '') : '';
+        $('entryModalTitle').textContent = item ? 'အချက်အလက် ပြင်ဆင်မည်' : 'အသစ်တင်ရန်';
+        $('fTitle').value = item ? item.title : '';
+        $('fOrigTitle').value = item ? (item.originalTitle || '') : '';
+        $('fCategory').value = item ? item.category : 'ဇာတ်လမ်းတွဲ';
+        $('fStatus').value = item ? item.status : 'ပြသနေဆဲ';
+        $('fYear').value = item ? item.year : 2026;
+        $('fGenres').value = item ? (item.genres || []).join(', ') : '';
+        $('fSynopsis').value = item ? (item.synopsis || '') : '';
+        $('fPosterUrl').value = item && item.posterUrl && !item.posterUrl.startsWith('data:') ? item.posterUrl : '';
+        $('posterFileLabel').textContent = item && item.posterUrl && item.posterUrl.startsWith('data:')
+          ? 'Data URL ပုံတင်ထားပြီး'
+          : 'စက်ထဲမှ ပုံရွေးမည် (Data URL)';
+        $('entryModal').classList.remove('hidden');
+        $('entryModal').classList.add('flex');
+      }
+
+      function closeEntryModal() {
+        $('entryModal').classList.add('hidden');
+        $('entryModal').classList.remove('flex');
+      }
+
+      // Detail & Episode Manager
+      function openDetailModal(id) {
+        const item = state.catalog.find((x) => x.id === id);
+        if (!item) return;
+        state.activeDetailId = id;
+        state.editingEpisodeId = null;
+        state.draftEpLocalKey = '';
+        state.draftEpSubFormat = '';
+        state.draftEpSubCues = [];
+
+        $('detailCatBadge').textContent = item.category;
+        $('detailSampleBadge').classList.toggle('hidden', !item.isSample);
+        renderDetailBody(item);
+
+        $('detailModal').classList.remove('hidden');
+        $('detailModal').classList.add('flex');
+      }
+
+      function closeDetailModal() {
+        $('detailModal').classList.add('hidden');
+        $('detailModal').classList.remove('flex');
+      }
+
+      function renderDetailBody(item) {
+        const eps = Array.isArray(item.episodes) ? item.episodes : [];
+        $('detailModalBody').innerHTML = `
+          <div class="flex flex-col sm:flex-row gap-5">
+            <div class="mx-auto sm:mx-0 aspect-[2/3] w-36 sm:w-44 shrink-0 overflow-hidden rounded-2xl border border-white/15">
+              ${renderPoster(item, 'detail')}
+            </div>
+            <div class="flex-1 space-y-2.5">
+              <h2 class="text-lg sm:text-2xl font-bold text-white">${escapeHtml(item.title)}</h2>
+              ${item.originalTitle ? `<p class="font-display text-xs text-slate-400">${escapeHtml(item.originalTitle)}</p>` : ''}
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="rounded-lg bg-white/10 px-2.5 py-0.5 text-slate-200">${escapeHtml(item.year)}</span>
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-0.5 text-amber-300">${escapeHtml(item.status)}</span>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${(item.genres || []).map((g) => `<span class="rounded-full border border-white/10 bg-[#0b0d12] px-2.5 py-0.5 text-[11px] text-slate-300">${escapeHtml(g)}</span>`).join('')}
+              </div>
+              <p class="text-xs sm:text-sm leading-relaxed text-slate-300">${escapeHtml(item.synopsis || '')}</p>
+            </div>
+          </div>
+
+          <!-- Episode Manager -->
+          <div class="space-y-3.5 border-t border-white/10 pt-4">
+            <h4 class="text-sm sm:text-base font-bold text-white">အပိုင်းများ စီမံခန့်ခွဲမှု (${eps.length} ပိုင်း)</h4>
+
+            <div class="space-y-2">
+              ${eps.length ? eps.map((ep, idx) => `
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 rounded-2xl border border-white/10 bg-[#0b0d12] p-3">
+                  <div class="min-w-0 flex flex-wrap items-center gap-2">
+                    <span class="rounded-lg bg-amber-500/20 px-2 py-0.5 font-display text-xs font-bold text-amber-300">EP ${ep.number}</span>
+                    <span class="truncate text-xs sm:text-sm font-semibold text-white">${escapeHtml(ep.title)}</span>
+                    ${ep.duration ? `<span class="text-[11px] text-slate-400">• ${escapeHtml(ep.duration)}</span>` : ''}
+                    ${ep.subtitleFormat ? `<span class="rounded bg-emerald-500/20 px-1.5 py-0.5 font-display text-[10px] font-semibold text-emerald-300">${escapeHtml(ep.subtitleFormat)}</span>` : ''}
+                  </div>
+                  <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+                    <button type="button" data-play="${ep.id}" class="rounded-lg bg-amber-500 px-3 py-1.5 text-xs font-bold text-[#0b0d12] hover:bg-amber-400">ကြည့်မည်</button>
+                    <button type="button" data-move="${ep.id}" data-dir="-1" ${idx === 0 ? 'disabled' : ''} class="rounded-lg border border-white/10 px-2 py-1.5 text-xs text-slate-300 hover:bg-white/10 disabled:opacity-30" title="အပေါ်ရွှေ့">↑</button>
+                    <button type="button" data-move="${ep.id}" data-dir="1" ${idx === eps.length - 1 ? 'disabled' : ''} class="rounded-lg border border-white/10 px-2 py-1.5 text-xs text-slate-300 hover:bg-white/10 disabled:opacity-30" title="အောက်ရွှေ့">↓</button>
+                    <button type="button" data-edit="${ep.id}" class="rounded-lg border border-white/10 px-2.5 py-1.5 text-xs text-slate-200 hover:bg-white/10">ပြင်</button>
+                    <button type="button" data-del="${ep.id}" class="rounded-lg border border-rose-500/30 px-2.5 py-1.5 text-xs text-rose-300 hover:bg-rose-950/40">ဖျက်</button>
+                  </div>
+                </div>
+              `).join('') : '<p class="rounded-xl border border-dashed border-white/10 p-4 text-center text-xs text-slate-400">အပိုင်းများ မရှိသေးပါ။ အောက်ပါဖောင်မှ ထည့်သွင်းပါ။</p>'}
+            </div>
+
+            <form id="epForm" class="space-y-3 rounded-2xl border border-white/10 bg-[#0b0d12]/80 p-4">
+              <div class="flex items-center justify-between">
+                <h5 id="epFormTitle" class="text-xs font-bold text-amber-300">+ အပိုင်းအသစ် ထည့်မည်</h5>
+                <button id="epCancelEditBtn" type="button" class="hidden text-xs text-slate-400 hover:text-white">ပယ်ဖျက်</button>
+              </div>
+              <div class="grid grid-cols-3 gap-2.5">
+                <input id="epNum" type="number" min="1" value="${eps.length + 1}" required placeholder="နံပါတ်" class="rounded-xl border border-white/10 bg-[#141824] px-3 py-2 text-xs text-white" />
+                <input id="epTitle" type="text" required placeholder="အပိုင်းခေါင်းစဉ် *" class="col-span-2 rounded-xl border border-white/10 bg-[#141824] px-3 py-2 text-xs text-white" />
+              </div>
+              <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                <input id="epDuration" type="text" placeholder="ကြာချိန် (ဥပမာ 42:10)" class="rounded-xl border border-white/10 bg-[#141824] px-3 py-2 text-xs text-white" />
+                <input id="epVideoUrl" type="text" placeholder="Direct MP4/WebM URL သို့မဟုတ် YouTube URL/ID" class="sm:col-span-2 rounded-xl border border-white/10 bg-[#141824] px-3 py-2 text-xs text-white" />
+              </div>
+              <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                <label class="flex cursor-pointer items-center justify-center rounded-xl border border-dashed border-white/20 bg-[#141824] px-3 py-2 text-[11px] text-slate-200 hover:border-amber-500">
+                  <span id="epLocalLabel">Local ဗီဒီယိုဖိုင် (လက်ရှိ session)</span>
+                  <input id="epLocalFile" type="file" accept="video/*" class="hidden" />
+                </label>
+                <label class="flex cursor-pointer items-center justify-center rounded-xl border border-dashed border-amber-500/40 bg-[#141824] px-3 py-2 text-[11px] text-amber-200 hover:border-amber-400">
+                  <span id="epSubLabel">စာတန်းထိုး (.srt / .ass / .vtt)</span>
+                  <input id="epSubFile" type="file" accept=".srt,.ass,.ssa,.vtt,text/plain" class="hidden" />
+                </label>
+              </div>
+              <div class="flex justify-end">
+                <button type="submit" class="rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-[#0b0d12] hover:bg-amber-400">
+                  အပိုင်းသိမ်းမည်
+                </button>
+              </div>
+            </form>
+          </div>
+        `;
+
+        $('detailModalBody').querySelectorAll('[data-play]').forEach((b) => {
+          b.onclick = () => openPlayer(item, b.dataset.play);
+        });
+
+        $('detailModalBody').querySelectorAll('[data-move]').forEach((b) => {
+          b.onclick = () => {
+            const idx = item.episodes.findIndex((e) => e.id === b.dataset.move);
+            const next = idx + Number(b.dataset.dir);
+            if (idx < 0 || next < 0 || next >= item.episodes.length) return;
+            const [moved] = item.episodes.splice(idx, 1);
+            item.episodes.splice(next, 0, moved);
+            saveCatalog();
+            renderDetailBody(item);
+            renderAll();
+          };
+        });
+
+        $('detailModalBody').querySelectorAll('[data-edit]').forEach((b) => {
+          b.onclick = () => {
+            const ep = item.episodes.find((e) => e.id === b.dataset.edit);
+            if (!ep) return;
+            state.editingEpisodeId = ep.id;
+            state.draftEpLocalKey = ep.localVideoKey || '';
+            state.draftEpSubFormat = ep.subtitleFormat || '';
+            state.draftEpSubCues = [...(ep.subtitleCues || [])];
+            $('epFormTitle').textContent = `EP ${ep.number} ပြင်ဆင်နေသည်`;
+            $('epCancelEditBtn').classList.remove('hidden');
+            $('epNum').value = ep.number;
+            $('epTitle').value = ep.title;
+            $('epDuration').value = ep.duration || '';
+            $('epVideoUrl').value = ep.videoUrl || '';
+            $('epLocalLabel').textContent = ep.localVideoKey ? 'Local ဗီဒီယို ချိတ်ပြီး' : 'Local ဗီဒီယိုဖိုင် (လက်ရှိ session)';
+            $('epSubLabel').textContent = ep.subtitleFormat ? `${ep.subtitleFormat} (${ep.subtitleCues?.length || 0} lines)` : 'စာတန်းထိုး (.srt / .ass / .vtt)';
+          };
+        });
+
+        $('detailModalBody').querySelectorAll('[data-del]').forEach((b) => {
+          b.onclick = async () => {
+            const ok = await confirmAction('ဤအပိုင်းကို ဖျက်ရန် သေချာပါသလား?');
+            if (!ok) return;
+            item.episodes = item.episodes.filter((e) => e.id !== b.dataset.del);
+            saveCatalog();
+            renderDetailBody(item);
+            renderAll();
+            toast('အပိုင်းကို ဖျက်လိုက်ပါပြီ', 'info');
+          };
+        });
+
+        $('epCancelEditBtn').onclick = () => {
+          state.editingEpisodeId = null;
+          renderDetailBody(item);
+        };
+
+        $('epLocalFile').onchange = (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const key = `vid_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+          sessionLocalVideos.set(key, URL.createObjectURL(file));
+          state.draftEpLocalKey = key;
+          $('epLocalLabel').textContent = file.name.slice(0, 20);
+          toast('Local ဗီဒီယိုကို လက်ရှိ session အတွက် ချိတ်ဆက်ပြီးပါပြီ', 'success');
+        };
+
+        $('epSubFile').onchange = async (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const parsed = parseSubtitle(await file.text(), file.name);
+          state.draftEpSubFormat = parsed.format;
+          state.draftEpSubCues = parsed.cues;
+          $('epSubLabel').textContent = `${parsed.format} (${parsed.cues.length} lines)`;
+          toast(`${parsed.format} စာတန်းထိုး ${parsed.cues.length} ကြောင်း ဖတ်ပြီးပါပြီ`, 'success');
+        };
+
+        $('epForm').onsubmit = (e) => {
+          e.preventDefault();
+          const epObj = {
+            id: state.editingEpisodeId || `ep_${Date.now()}`,
+            number: Number($('epNum').value) || 1,
+            title: $('epTitle').value.trim(),
+            duration: $('epDuration').value.trim(),
+            videoUrl: $('epVideoUrl').value.trim(),
+            localVideoKey: state.draftEpLocalKey,
+            subtitleFormat: state.draftEpSubFormat,
+            subtitleCues: state.draftEpSubCues
+          };
+          if (!Array.isArray(item.episodes)) item.episodes = [];
+          if (state.editingEpisodeId) {
+            const idx = item.episodes.findIndex((x) => x.id === state.editingEpisodeId);
+            if (idx >= 0) item.episodes[idx] = epObj;
+          } else {
+            item.episodes.push(epObj);
+          }
+          state.editingEpisodeId = null;
+          state.draftEpLocalKey = '';
+          state.draftEpSubFormat = '';
+          state.draftEpSubCues = [];
+          saveCatalog();
+          renderDetailBody(item);
+          renderAll();
+          toast('အပိုင်းသိမ်းဆည်းပြီးပါပြီ', 'success');
+        };
+      }
+
+      // Built-in Video Player with Episode Switcher Strip & Subtitle Controls
+      function openPlayer(item, episodeId) {
+        const ep = (item.episodes || []).find((e) => e.id === episodeId) || item.episodes?.[0];
+        if (!ep) return;
+
+        state.player.item = item;
+        state.player.episodeId = ep.id;
+        state.player.cues = Array.isArray(ep.subtitleCues) ? ep.subtitleCues : [];
+        state.player.offset = 0;
+        state.player.isYouTube = false;
+        $('offsetValueLabel').textContent = '0.0s';
+
+        const video = $('html5Video');
+        const iframe = $('youtubeIframe');
+        const notice = $('noVideoNotice');
+
+        video.pause();
+        video.removeAttribute('src');
+        iframe.src = '';
+        iframe.classList.add('hidden');
+        notice.classList.add('hidden');
+        video.classList.remove('hidden');
+
+        $('playerTitle').textContent = `${item.title} — EP ${ep.number}: ${ep.title}`;
+        $('playerMeta').textContent = `${item.category}${ep.duration ? ` • ${ep.duration}` : ''}${ep.subtitleFormat ? ` • ${ep.subtitleFormat}` : ''}`;
+
+        const localUrl = ep.localVideoKey ? sessionLocalVideos.get(ep.localVideoKey) : '';
+        const ytEmbed = !localUrl ? resolveYouTubeEmbed(ep.videoUrl) : '';
+
+        if (ytEmbed) {
+          state.player.isYouTube = true;
+          video.classList.add('hidden');
+          iframe.classList.remove('hidden');
+          iframe.src = ytEmbed;
+        } else if (localUrl || ep.videoUrl) {
+          video.src = localUrl || ep.videoUrl;
+          video.load();
+        } else {
+          video.classList.add('hidden');
+          notice.classList.remove('hidden');
+        }
+
+        // Episode Switcher Strip
+        const strip = $('playerEpisodeStrip');
+        if ((item.episodes || []).length > 1) {
+          strip.classList.remove('hidden');
+          strip.innerHTML = `
+            <div class="flex items-center gap-1.5">
+              <span class="text-[11px] text-slate-400 shrink-0 mr-1">အပိုင်းများ:</span>
+              ${item.episodes.map((e) => `
+                <button type="button" data-switch-ep="${e.id}" class="shrink-0 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                  e.id === ep.id
+                    ? 'bg-amber-500 text-[#0b0d12]'
+                    : 'bg-[#141824] text-slate-300 hover:bg-white/10'
+                }">EP ${e.number}</button>
+              `).join('')}
+            </div>
+          `;
+          strip.querySelectorAll('button').forEach((b) => {
+            b.onclick = () => openPlayer(item, b.dataset.switchEp);
+          });
+        } else {
+          strip.classList.add('hidden');
+        }
+
+        setSubtitleSize(state.player.sizeKey);
+        renderCueList();
+        renderSubtitleAt(0);
+
+        $('playerModal').classList.remove('hidden');
+        $('playerModal').classList.add('flex');
+      }
+
+      function closePlayer() {
+        $('html5Video').pause();
+        $('html5Video').removeAttribute('src');
+        $('youtubeIframe').src = '';
+        $('playerModal').classList.add('hidden');
+        $('playerModal').classList.remove('flex');
+      }
+
+      function setSubtitleSize(key) {
+        state.player.sizeKey = SUB_SIZES[key] ? key : 'M';
+        $('subtitleOverlayText').style.fontSize = `${SUB_SIZES[state.player.sizeKey]}px`;
+        document.querySelectorAll('.sub-size-btn').forEach((b) => {
+          const active = b.dataset.subsize === state.player.sizeKey;
+          b.className = `sub-size-btn rounded px-2.5 py-1 text-[11px] font-semibold ${
+            active ? 'bg-amber-500 text-[#0b0d12]' : 'text-slate-300 hover:bg-white/10'
+          }`;
+        });
+      }
+
+      function renderSubtitleAt(mediaTime) {
+        const el = $('subtitleOverlayText');
+        if (!state.player.subtitleOn || !state.player.cues.length) {
+          el.classList.add('hidden');
+          el.textContent = '';
+          return;
+        }
+        const adjusted = mediaTime - state.player.offset;
+        const hit = state.player.cues.find((c) => adjusted >= c.start && adjusted <= c.end);
+        if (hit) {
+          el.textContent = hit.text;
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      }
+
+      function renderCueList() {
+        const box = $('cueListDrawer');
+        if (!state.player.cues.length) {
+          box.innerHTML = '<p class="py-3 text-center text-xs text-slate-400">စာတန်းထိုးစာကြောင်းများ မရှိသေးပါ။</p>';
+          return;
+        }
+        box.innerHTML = state.player.cues.map((c) => `
+          <button type="button" data-cue-time="${c.start}" class="flex w-full items-start gap-3 rounded-xl px-3 py-2 text-left text-xs hover:bg-white/10">
+            <span class="shrink-0 rounded bg-amber-500/20 px-1.5 py-0.5 font-display text-[11px] font-semibold text-amber-300">${formatTime(c.start)}</span>
+            <span class="whitespace-pre-line text-slate-200">${escapeHtml(c.text)}</span>
+          </button>
+        `).join('');
+        box.querySelectorAll('button').forEach((b) => {
+          b.onclick = () => {
+            const t = Math.max(0, (Number(b.dataset.cueTime) || 0) + state.player.offset);
+            if (!state.player.isYouTube && !$('html5Video').classList.contains('hidden')) {
+              $('html5Video').currentTime = t;
+            }
+            renderSubtitleAt(t);
+          };
+        });
+      }
+
+      // Storage Drawer
+      function openStorageDrawer() {
+        updateStorageStats(JSON.stringify(state.catalog).length);
+        $('storageDrawer').classList.remove('hidden');
+        $('storageDrawer').classList.add('flex');
+      }
+
+      function closeStorageDrawer() {
+        $('storageDrawer').classList.add('hidden');
+        $('storageDrawer').classList.remove('flex');
+      }
+
+      function handleNavigation(target) {
+        document.querySelectorAll('.mob-nav-btn').forEach((b) => {
+          const active = b.dataset.mobNav === target;
+          b.classList.toggle('text-amber-400', active);
+          b.classList.toggle('text-slate-400', !active);
+        });
+        document.querySelectorAll('[data-desk-nav]').forEach((b) => {
+          const active = b.dataset.deskNav === target;
+          b.className = active
+            ? 'rounded-xl px-3.5 py-2 text-xs font-semibold text-amber-400 bg-amber-500/10 transition hover:bg-amber-500/15'
+            : 'rounded-xl px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/5 hover:text-white';
+        });
+
+        if (target === 'home') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else if (target === 'search') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          $('searchInput').focus();
+        } else if (target === 'add') {
+          openEntryModal(null);
+        } else if (target === 'storage') {
+          openStorageDrawer();
+        }
+      }
+
+      function bindEvents() {
+        $('brandBtn').onclick = () => {
+          state.category = 'အားလုံး';
+          state.status = 'အားလုံး';
+          state.genre = 'အားလုံး';
+          state.search = '';
+          $('searchInput').value = '';
+          $('clearSearchBtn').classList.add('hidden');
+          renderAll();
+          handleNavigation('home');
+        };
+
+        document.querySelectorAll('[data-desk-nav]').forEach((b) => {
+          b.onclick = () => handleNavigation(b.dataset.deskNav);
+        });
+        document.querySelectorAll('[data-mob-nav]').forEach((b) => {
+          b.onclick = () => handleNavigation(b.dataset.mobNav);
+        });
+
+        $('topAddBtn').onclick = () => openEntryModal(null);
+
+        $('searchInput').oninput = (e) => {
+          state.search = e.target.value;
+          $('clearSearchBtn').classList.toggle('hidden', !state.search);
+          renderCatalog();
+        };
+        $('clearSearchBtn').onclick = () => {
+          state.search = '';
+          $('searchInput').value = '';
+          $('clearSearchBtn').classList.add('hidden');
+          renderCatalog();
+        };
+        $('resetFiltersBtn').onclick = () => {
+          state.category = 'အားလုံး';
+          state.status = 'အားလုံး';
+          state.genre = 'အားလုံး';
+          state.search = '';
+          $('searchInput').value = '';
+          $('clearSearchBtn').classList.add('hidden');
+          renderAll();
+        };
+
+        // Entry Modal
+        $('closeEntryModalBtn').onclick = closeEntryModal;
+        $('cancelEntryModalBtn').onclick = closeEntryModal;
+        $('fPosterFile').onchange = (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            state.draftPosterUrl = String(reader.result || '');
+            $('posterFileLabel').textContent = file.name.slice(0, 22);
+          };
+          reader.readAsDataURL(file);
+        };
+        $('clearPosterBtn').onclick = () => {
+          state.draftPosterUrl = '';
+          $('fPosterUrl').value = '';
+          $('posterFileLabel').textContent = 'စက်ထဲမှ ပုံရွေးမည် (Data URL)';
+        };
+        $('entryForm').onsubmit = (e) => {
+          e.preventDefault();
+          const title = $('fTitle').value.trim();
+          const existing = state.editingItemId
+            ? state.catalog.find((x) => x.id === state.editingItemId)
+            : null;
+          const urlPoster = $('fPosterUrl').value.trim();
+
+          const record = {
+            id: existing ? existing.id : `cb_${Date.now()}`,
+            isSample: false,
+            title,
+            originalTitle: $('fOrigTitle').value.trim(),
+            category: $('fCategory').value,
+            status: $('fStatus').value,
+            year: Number($('fYear').value) || 2026,
+            genres: $('fGenres').value.split(',').map((g) => g.trim()).filter(Boolean),
+            synopsis: $('fSynopsis').value.trim(),
+            posterUrl: urlPoster || state.draftPosterUrl || '',
+            palette: existing?.palette || pickPalette(title),
+            episodes: existing ? (existing.episodes || []) : []
+          };
+
+          if (existing) {
+            const idx = state.catalog.findIndex((x) => x.id === existing.id);
+            state.catalog[idx] = record;
+          } else {
+            state.catalog.unshift(record);
+          }
+
+          saveCatalog();
+          closeEntryModal();
+          renderAll();
+          if (state.activeDetailId === record.id && !$('detailModal').classList.contains('hidden')) {
+            renderDetailBody(record);
+          }
+          toast(existing ? 'ပြင်ဆင်မှု သိမ်းဆည်းပြီးပါပြီ' : 'စာရင်းထဲ ထည့်သွင်းပြီးပါပြီ', 'success');
+        };
+
+        // Detail Modal
+        $('closeDetailModalBtn').onclick = closeDetailModal;
+        $('detailEditBtn').onclick = () => {
+          const item = state.catalog.find((x) => x.id === state.activeDetailId);
+          if (item) openEntryModal(item);
+        };
+        $('detailDeleteBtn').onclick = async () => {
+          const item = state.catalog.find((x) => x.id === state.activeDetailId);
+          if (!item) return;
+          const ok = await confirmAction(`"${item.title}" ကို စာရင်းမှ ဖျက်ရန် သေချာပါသလား?`);
+          if (!ok) return;
+          state.catalog = state.catalog.filter((x) => x.id !== item.id);
+          saveCatalog();
+          closeDetailModal();
+          renderAll();
+          toast('ဖျက်လိုက်ပါပြီ', 'info');
+        };
+
+        // Player Controls
+        $('closePlayerBtn').onclick = closePlayer;
+        $('html5Video').ontimeupdate = (e) => renderSubtitleAt(e.target.currentTime);
+        $('subToggleBtn').onclick = () => {
+          state.player.subtitleOn = !state.player.subtitleOn;
+          $('subToggleBtn').textContent = `စာတန်းထိုး: ${state.player.subtitleOn ? 'ON' : 'OFF'}`;
+          renderSubtitleAt($('html5Video').currentTime || 0);
+        };
+        document.querySelectorAll('.sub-size-btn').forEach((b) => {
+          b.onclick = () => setSubtitleSize(b.dataset.subsize);
+        });
+        const updateOffset = (delta) => {
+          const next = Math.max(-5, Math.min(5, Math.round((state.player.offset + delta) * 2) / 2));
+          state.player.offset = next;
+          $('offsetValueLabel').textContent = `${next > 0 ? '+' : ''}${next.toFixed(1)}s`;
+          renderSubtitleAt($('html5Video').currentTime || 0);
+        };
+        $('offsetMinusBtn').onclick = () => updateOffset(-0.5);
+        $('offsetPlusBtn').onclick = () => updateOffset(0.5);
+        $('cueListToggleBtn').onclick = () => $('cueListDrawer').classList.toggle('hidden');
+        $('playerSubFileInput').onchange = async (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const parsed = parseSubtitle(await file.text(), file.name);
+          state.player.cues = parsed.cues;
+          state.player.subtitleOn = true;
+          $('subToggleBtn').textContent = 'စာတန်းထိုး: ON';
+          renderCueList();
+          renderSubtitleAt($('html5Video').currentTime || 0);
+          toast(`${parsed.format} စာတန်းထိုး ${parsed.cues.length} ကြောင်း တင်ပြီးပါပြီ`, 'success');
+        };
+
+        // Storage & Publish Drawer
+        $('closeStorageDrawerBtn').onclick = closeStorageDrawer;
+        $('storageDrawer').onclick = (e) => {
+          if (e.target === $('storageDrawer')) closeStorageDrawer();
+        };
+        $('exportJsonBtn').onclick = () => {
+          const blob = new Blob([JSON.stringify(state.catalog, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `cinebox-mm-backup-${new Date().toISOString().slice(0, 10)}.json`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          toast('JSON Backup ဒေါင်းလုဒ်ဆွဲပြီးပါပြီ', 'success');
+        };
+        $('importJsonInput').onchange = async (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          try {
+            const parsed = JSON.parse(await file.text());
+            if (!Array.isArray(parsed)) throw new Error('Invalid array');
+            state.catalog = parsed;
+            saveCatalog();
+            renderAll();
+            toast(`ဇာတ်ကား ${parsed.length} ခု ပြန်သွင်းပြီးပါပြီ`, 'success');
+          } catch (_) {
+            toast('JSON ဖိုင်ပုံစံ မှားယွင်းနေပါသည်', 'error');
+          }
+          e.target.value = '';
+        };
+        $('downloadHtmlBtn').onclick = () => {
+          const html = `<!DOCTYPE html>\n${document.documentElement.outerHTML}`;
+          const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'index.html';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          toast('index.html ဖိုင်ကို ဒေါင်းလုဒ်ဆွဲပြီးပါပြီ', 'success');
+        };
+        $('resetSamplesBtn').onclick = () => {
+          state.catalog = getSampleCatalog();
+          saveCatalog();
+          renderAll();
+          toast('နမူနာ ၃ ကား ပြန်ထည့်ပြီးပါပြီ', 'success');
+        };
+      }
+
+      registerDynamicManifest();
+      loadCatalog();
+      bindEvents();
+      renderAll();
+    })();
+  </script>
+
+</body></html>
